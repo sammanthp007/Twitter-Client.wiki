@@ -1,4 +1,4 @@
-Welcome to the Twitter-Client wiki!
+Welcome to the Wiki for everything I did in the iOS class!
 
 You can get link to all the documentation from here:
 
